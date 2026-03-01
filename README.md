@@ -1,0 +1,2 @@
+# bqx
+BQ Browser Extension
